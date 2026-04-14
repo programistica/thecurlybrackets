@@ -19,7 +19,23 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@mui/material": ["./node_modules/@mui/material"],
+      "@mui/material/*": ["./node_modules/@mui/material/*"],
+      "@mui/icons-material": ["./node_modules/@mui/icons-material"],
+      "@mui/icons-material/*": ["./node_modules/@mui/icons-material/*"],
+      "@mui/material-nextjs": ["./node_modules/@mui/material-nextjs"],
+      "@mui/material-nextjs/*": ["./node_modules/@mui/material-nextjs/*"],
+      "@mui/system": ["./node_modules/@mui/system"],
+      "@mui/system/*": ["./node_modules/@mui/system/*"],
+      "@mui/utils": ["./node_modules/@mui/utils"],
+      "@mui/utils/*": ["./node_modules/@mui/utils/*"],
+      "@emotion/react": ["./node_modules/@emotion/react"],
+      "@emotion/react/*": ["./node_modules/@emotion/react/*"],
+      "@emotion/styled": ["./node_modules/@emotion/styled"],
+      "@emotion/styled/*": ["./node_modules/@emotion/styled/*"],
+      "@emotion/cache": ["./node_modules/@emotion/cache"],
+      "@emotion/cache/*": ["./node_modules/@emotion/cache/*"]
     }
   },
   "include": [
