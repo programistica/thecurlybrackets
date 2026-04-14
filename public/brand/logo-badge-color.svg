@@ -28,61 +28,38 @@
   <ellipse cx="420" cy="500" rx="160" ry="120"
            fill="#C4A882" opacity="0.08" clip-path="url(#badge)"/>
 
-  <!-- EST. label top -->
-  <text x="400" y="148"
-        font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
-        font-size="22" font-weight="600"
-        fill="#4A3D37" text-anchor="middle"
-        letter-spacing="9">EST. PRESENT</text>
-  <!-- Rule under EST -->
-  <line x1="268" y1="158" x2="332" y2="158" stroke="#4A3D37" stroke-width="1" opacity="0.5"/>
-  <line x1="468" y1="158" x2="532" y2="158" stroke="#4A3D37" stroke-width="1" opacity="0.5"/>
-  <rect x="348" y="152" width="5" height="5" fill="#C4672A" transform="rotate(45 350.5 154.5)"/>
-
   <!-- LEFT curly bracket — RUST -->
-  <text x="148" y="558"
+  <text x="148" y="523"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
         font-size="330" font-weight="bold"
         fill="#C4672A" text-anchor="middle"
         clip-path="url(#badge)">{</text>
 
   <!-- RIGHT curly bracket — RUST -->
-  <text x="652" y="558"
+  <text x="652" y="523"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
         font-size="330" font-weight="bold"
         fill="#C4672A" text-anchor="middle"
         clip-path="url(#badge)">}</text>
 
-  <!-- "THE" — small label top-left of text block -->
-  <text x="232" y="330"
+  <!-- "THE" — small label -->
+  <text x="232" y="295"
         font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
         font-size="40" font-weight="900"
         fill="#2E2623" text-anchor="start"
         letter-spacing="7">THE</text>
-  <!-- thin rule under THE -->
-  <line x1="232" y1="339" x2="286" y2="339" stroke="#2E2623" stroke-width="1.5" opacity="0.5"/>
 
   <!-- "CURLY" — large -->
-  <text x="404" y="458"
+  <text x="404" y="423"
         font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
         font-size="145" font-weight="900"
         fill="#2E2623" text-anchor="middle"
         letter-spacing="-2">CURLY</text>
 
-  <!-- Thin rule between CURLY and BRACKETS -->
-  <line x1="218" y1="470" x2="592" y2="470" stroke="#4A3D37" stroke-width="1" opacity="0.3"/>
-
   <!-- "BRACKETS" — large -->
-  <text x="404" y="567"
+  <text x="404" y="532"
         font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
         font-size="108" font-weight="900"
         fill="#2E2623" text-anchor="middle"
         letter-spacing="-1">BRACKETS</text>
-
-  <!-- Bottom tagline arc -->
-  <path id="arc-bottom" d="M 158,590 A 290,290 0 0,0 642,590" fill="none"/>
-  <text font-family="'Arial Narrow', Arial, sans-serif"
-        font-size="18" fill="#4A3D37" letter-spacing="4" opacity="0.8">
-    <textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">◆ CODE BY DAY · ROCK BY NIGHT ◆</textPath>
-  </text>
 </svg>
