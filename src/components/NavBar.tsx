@@ -68,7 +68,7 @@ export default function NavBar() {
               fontSize: { xs: "1.3rem", md: "1.6rem" },
             }}
           >
-            {"{"}&nbsp;The Curly Bracket&nbsp;{"}"}
+            {"{"}&nbsp;The Curly Brackets&nbsp;{"}"}
           </Typography>
 
           {/* Desktop links */}

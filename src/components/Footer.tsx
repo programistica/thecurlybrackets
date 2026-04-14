@@ -207,7 +207,7 @@ export default function Footer() {
               letterSpacing: "0.06em",
             }}
           >
-            {"{"}&nbsp;The Curly Bracket&nbsp;{"}"}
+            {"{"}&nbsp;The Curly Brackets&nbsp;{"}"}
           </Typography>
 
           <Box sx={{ textAlign: { xs: "left", sm: "right" } }}>
@@ -220,7 +220,7 @@ export default function Footer() {
                 display: "block",
               }}
             >
-              &copy; {new Date().getFullYear()} The Curly Bracket. All rights
+              &copy; {new Date().getFullYear()} The Curly Brackets. All rights
               reserved.
             </Typography>
             <Typography

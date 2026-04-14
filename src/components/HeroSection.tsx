@@ -79,7 +79,7 @@ export default function HeroSection() {
         >
           The Curly
           <br />
-          Bracket
+          Brackets
         </Typography>
 
         {/* Bracket accent divider */}

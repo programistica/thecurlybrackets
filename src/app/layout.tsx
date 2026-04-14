@@ -25,8 +25,8 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "The Curly Bracket",
-  description: "Official landing page for The Curly Bracket",
+  title: "The Curly Brackets",
+  description: "Official landing page for The Curly Brackets",
 };
 
 export default function RootLayout({
