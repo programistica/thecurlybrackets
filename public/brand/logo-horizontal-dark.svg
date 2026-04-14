@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <!-- Dark background -->
+  <rect width="800" height="200" fill="#2E2623"/>
+
+  <!-- Left bracket -->
+  <text x="28" y="158"
+        font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+        font-size="175" font-weight="bold"
+        fill="#C4672A">{</text>
+
+  <!-- Right bracket -->
+  <text x="765" y="158"
+        font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+        font-size="175" font-weight="bold"
+        fill="#C4672A" text-anchor="end">}</text>
+
+  <!-- Decorative rule left -->
+  <line x1="90" y1="100" x2="134" y2="100" stroke="#B8ADA0" stroke-width="1" opacity="0.5"/>
+  <!-- Decorative rule right -->
+  <line x1="666" y1="100" x2="710" y2="100" stroke="#B8ADA0" stroke-width="1" opacity="0.5"/>
+
+  <!-- "THE" small -->
+  <text x="147" y="82"
+        font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+        font-size="19" font-weight="700"
+        fill="#B8ADA0" text-anchor="start"
+        letter-spacing="5">THE</text>
+
+  <!-- Main name -->
+  <text x="400" y="132"
+        font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-size="80" font-weight="900"
+        fill="#F2EEE6" text-anchor="middle"
+        letter-spacing="-1">CURLY BRACKETS</text>
+
+  <!-- Thin rule -->
+  <line x1="147" y1="145" x2="653" y2="145" stroke="#B8ADA0" stroke-width="0.8" opacity="0.35"/>
+
+  <!-- Tagline -->
+  <text x="400" y="167"
+        font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+        font-size="13" fill="#B8ADA0"
+        text-anchor="middle" letter-spacing="5"
+        font-style="italic">CODE BY DAY · ROCK BY NIGHT</text>
+</svg>

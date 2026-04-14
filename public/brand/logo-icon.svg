@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Dark square background -->
+  <rect width="400" height="400" fill="#2E2623"/>
+
+  <!-- Thin border frame -->
+  <rect x="12" y="12" width="376" height="376" fill="none"
+        stroke="#B8ADA0" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Large brackets -->
+  <text x="72" y="290"
+        font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+        font-size="240" font-weight="bold"
+        fill="#C4672A" text-anchor="middle">{</text>
+
+  <text x="328" y="290"
+        font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+        font-size="240" font-weight="bold"
+        fill="#C4672A" text-anchor="middle">}</text>
+
+  <!-- Small TCB monogram in center -->
+  <text x="200" y="218"
+        font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-size="38" font-weight="900"
+        fill="#F2EEE6" text-anchor="middle"
+        letter-spacing="2">TCB</text>
+
+  <!-- Small rule under TCB -->
+  <line x1="160" y1="228" x2="240" y2="228" stroke="#B8ADA0" stroke-width="1" opacity="0.5"/>
+</svg>

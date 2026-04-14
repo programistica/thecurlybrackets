@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+  <!-- transparent background -->
+
+  <!-- Subtle top label -->
+  <text
+    x="240" y="32"
+    font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    font-size="11"
+    font-weight="600"
+    fill="#B8ADA0"
+    text-anchor="middle"
+    letter-spacing="6"
+  >EST. PRESENT</text>
+
+  <!-- Thin rule under label -->
+  <line x1="180" y1="40" x2="300" y2="40" stroke="#B8ADA0" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Main curly brackets symbol -->
+  <text
+    x="240" y="130"
+    font-family="'Courier New', Courier, monospace"
+    font-size="90"
+    font-weight="700"
+    fill="#F2EEE6"
+    text-anchor="middle"
+    letter-spacing="10"
+  >{ — }</text>
+
+  <!-- Band name -->
+  <text
+    x="240" y="172"
+    font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    font-size="26"
+    font-weight="700"
+    fill="#F2EEE6"
+    text-anchor="middle"
+    letter-spacing="7"
+  >THE CURLY BRACKETS</text>
+
+  <!-- Thin rule under name -->
+  <line x1="60" y1="183" x2="420" y2="183" stroke="#B8ADA0" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Tagline -->
+  <text
+    x="240" y="204"
+    font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    font-size="10"
+    font-weight="400"
+    fill="#B8ADA0"
+    text-anchor="middle"
+    letter-spacing="4"
+    font-style="italic"
+  >CODE BY DAY. ROCK BY NIGHT.</text>
+</svg>
