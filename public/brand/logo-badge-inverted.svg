@@ -22,17 +22,17 @@
   <rect x="5" y="5" width="790" height="790" clip-path="url(#badge)"
         fill="#4A3D37" filter="url(#grain)" opacity="0.25"/>
 
-  <!-- LEFT curly bracket — off-white -->
-  <text x="148" y="523"
+  <!-- LEFT curly bracket — off-white, flanking at edge -->
+  <text x="30" y="530"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
-        font-size="330" font-weight="bold"
-        fill="#F2EEE6" text-anchor="middle"
+        font-size="240" font-weight="bold"
+        fill="#F2EEE6" text-anchor="start"
         clip-path="url(#badge)">{</text>
 
-  <!-- RIGHT curly bracket — off-white -->
-  <text x="652" y="523"
+  <!-- RIGHT curly bracket — off-white, flanking at edge -->
+  <text x="770" y="530"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
-        font-size="330" font-weight="bold"
+        font-size="240" font-weight="bold"
         fill="#F2EEE6" text-anchor="middle"
         clip-path="url(#badge)">}</text>
 

@@ -28,18 +28,18 @@
   <ellipse cx="420" cy="500" rx="160" ry="120"
            fill="#C4A882" opacity="0.08" clip-path="url(#badge)"/>
 
-  <!-- LEFT curly bracket — RUST -->
-  <text x="148" y="523"
+  <!-- LEFT curly bracket — RUST, flanking at edge -->
+  <text x="30" y="530"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
-        font-size="330" font-weight="bold"
-        fill="#C4672A" text-anchor="middle"
+        font-size="240" font-weight="bold"
+        fill="#C4672A" text-anchor="start"
         clip-path="url(#badge)">{</text>
 
-  <!-- RIGHT curly bracket — RUST -->
-  <text x="652" y="523"
+  <!-- RIGHT curly bracket — RUST, flanking at edge -->
+  <text x="770" y="530"
         font-family="Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
-        font-size="330" font-weight="bold"
-        fill="#C4672A" text-anchor="middle"
+        font-size="240" font-weight="bold"
+        fill="#C4672A" text-anchor="end"
         clip-path="url(#badge)">}</text>
 
   <!-- "THE" — small label -->
